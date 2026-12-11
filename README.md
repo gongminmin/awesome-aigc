@@ -100,6 +100,7 @@ This category takes single image or multiple images as input.
 | Name | TRL | More Links |
 |-|-|-|
 | [img2img](https://huggingface.co/spaces/fffiloni/stable-diffusion-img2img) | 6-7 | [[Paper]](https://arxiv.org/abs/2112.10752) [[Code]](https://huggingface.co/spaces/fffiloni/stable-diffusion-img2img/tree/main) |
+| [PicToHD](https://pictohd.com/) | 7-8 | |
 
 ### Image to Mesh
 
